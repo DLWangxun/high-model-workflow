@@ -1,0 +1,4 @@
+interface:
+  display_name: "High Model Workflow"
+  short_description: "Orchestrate OpenSpec delivery with gated TDD and review"
+  default_prompt: "Use $high-model-workflow to take this request from clarification through OpenSpec, Sol implementation, verification, and approval-gated archival."
